@@ -5,7 +5,7 @@ Automatically starts your car using Drone Mobile when cold weather is detected.
 ## Features
 
 - Checks the car's temperature.
-- Configurable temperature threshold (default: 36°F)
+- Configurable temperature threshold
 - Secure credential storage using environment variables
 - Structured logging for monitoring
 - Retry logic for network failures
@@ -24,7 +24,7 @@ Automatically starts your car using Drone Mobile when cold weather is detected.
 Edit `config.json` with your settings:
 ```json
 {
-  "max_starting_temp": 36,
+  "max_starting_temp": 40,
   "device_key": "optional_device_key_for_multiple_vehicles"
 }
 ```
