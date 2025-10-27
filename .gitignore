@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Credentials file
+credentials
+
+# Config file
+config.json
+
+# Log files
+*.log
+
+# Token files
+drone_mobile_token.txt
+drone_mobile_token.txt.lock
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
